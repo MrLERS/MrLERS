@@ -95,5 +95,5 @@ When I'm not architecting systems, I'm passionate about **2D Game Development** 
 <p align="center">
   <i>"Debugging the system, one sprint at a time."</i>
   <br><br>
-  <a target="_blank" href="TU_LINK_DE_LINKEDIN"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"></a>
+  <a target="_blank" href="https://www.linkedin.com/in/lenin-reyes-7622b7135"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"></a>
 </p>
